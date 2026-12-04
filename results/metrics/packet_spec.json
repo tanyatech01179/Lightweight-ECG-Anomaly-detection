@@ -1,0 +1,13 @@
+{
+  "samples_per_window": 216,
+  "bytes_per_sample": 2,
+  "waveform_bytes": 432,
+  "continuous_beat_packet_bytes": 450,
+  "alert_window_packet_bytes": 458,
+  "periodic_summary_packet_bytes": 26,
+  "summary_period_sec": 30.0,
+  "per_beat_summary_packet_bytes": 20,
+  "window_pre_sec": 0.2,
+  "window_post_sec": 0.4,
+  "algorithmic_lookahead_delay_sec": 0.4
+}
